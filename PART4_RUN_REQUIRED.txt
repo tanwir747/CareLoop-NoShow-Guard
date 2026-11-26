@@ -1,0 +1,1 @@
+Run 04_genai.ipynb with your own Gemini API key to generate notes_analysed.csv and notes_merged.csv. No model-generated note classifications have been fabricated in this package.\n
